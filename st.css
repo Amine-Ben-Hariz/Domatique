@@ -1,0 +1,15 @@
+body {
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  header {
+    background-image: url('cinema-bg.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+  }
+  

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Domatique - Accueil</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="logo.png" alt="Logo" width="40" height="40">
+          <span class="text-gold fw-bold">Domatique</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#movies">Films</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact/contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" style="background-image: url('gladiator.png');">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img src="logo.png" alt="Domatique" width="80" class="mb-3 d-none d-md-inline-block" style="filter: drop-shadow(0 0 10px rgba(245,197,24,0.5));">
+        <h1 class="hero-title">Vivez le Cinéma <br><span class="text-gold">Autrement</span></h1>
+        <p class="hero-subtitle">Découvrez notre sélection des meilleurs films de la semaine. Réservez vos places en ligne dès maintenant.</p>
+        <a href="#movies" class="btn btn-warning btn-lg px-5 rounded-pill shadow">Voir les séances</a>
+      </div>
+    </section>
+
+    <!-- Days Navigation -->
+    <div class="container">
+      <div class="day-selector">
+        <a href="index.html#movies" class="day-tab active">Lundi</a>
+        <a href="index2.html#movies" class="day-tab">Mardi</a>
+        <a href="index3.html#movies" class="day-tab">Mercredi</a>
+        <a href="index.html#movies" class="day-tab">Jeudi</a>
+        <a href="index2.html#movies" class="day-tab">Vendredi</a>
+        <a href="index3.html#movies" class="day-tab">Samedi</a>
+        <a href="index.html#movies" class="day-tab">Dimanche</a>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container my-5" id="movies">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="m-0">À l'affiche <span class="text-gold">Aujourd'hui</span></h2>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Movie 1 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="boulice.jpg" alt="BOLICE" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">BOLICE</h5>
+                <p class="movie-meta">Comédie • 2h</p>
+              </div>
+              <a href="reservation.html?film=BOLICE" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+        <!-- Movie 2 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="st.jpg" alt="سوبر تونسي" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">سوبر تونسي</h5>
+                <p class="movie-meta">Comédie • 1h45</p>
+              </div>
+              <a href="reservation.html?film=سوبر تونسي" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+        <!-- Movie 3 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="viana.jpg" alt="Viana 2" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">Viana 2</h5>
+                <p class="movie-meta">Animation • 2h</p>
+              </div>
+              <a href="reservation.html?film=Viana 2" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+        <!-- Movie 4 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="gladiator.png" alt="Gladiator 2" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">Gladiator 2</h5>
+                <p class="movie-meta">Action • 2h</p>
+              </div>
+              <a href="reservation.html?film=Gladiator 2" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+        <!-- Movie 5 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="neige.jpg" alt="La reine des neiges" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">La Reine des Neiges</h5>
+                <p class="movie-meta">Animation • 1h45</p>
+              </div>
+              <a href="reservation.html?film=La Reine des Neiges" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+        <!-- Movie 6 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <div class="movie-img-container">
+              <img src="dachra.jpg" alt="دشرة" />
+            </div>
+            <div class="movie-card-body">
+              <div>
+                <h5 class="movie-title">دشرة</h5>
+                <p class="movie-meta">Horreur • 2h</p>
+              </div>
+              <a href="reservation.html?film=دشرة" class="btn btn-warning w-100 rounded-pill">Réserver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-custom text-center">
+      <div class="container">
+        <img style="width: 40px; filter: grayscale(1) opacity(0.5); margin-bottom: 10px;" src="logo.png" alt="">
+        <p class="mb-0 text-muted">© 2024 Domatique Tunis - Tous droits réservés.</p>
+      </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

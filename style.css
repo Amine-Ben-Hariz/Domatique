@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #0f1014;
+  --bg-darker: #090a0c;
+  --bg-card: #1c1d24;
+  --text-main: #f5f5f7;
+  --text-muted: #a0a0a5;
+  --gold-primary: #f5c518;
+  --gold-hover: #e0b010;
+  --card-glow: rgba(245, 197, 24, 0.15);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.text-gold {
+  color: var(--gold-primary) !important;
+}
+
+.bg-gold {
+  background-color: var(--gold-primary) !important;
+  color: #000 !important;
+  border: none;
+}
+
+.bg-gold:hover {
+  background-color: var(--gold-hover) !important;
+  color: #000 !important;
+}
+
+.btn-warning {
+  background-color: var(--gold-primary);
+  border-color: var(--gold-primary);
+  font-weight: 500;
+  color: #111;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: var(--gold-hover);
+  border-color: var(--gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--card-glow);
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: rgba(9, 10, 12, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 15px 0;
+}
+
+.navbar-custom .navbar-brand img {
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(245, 197, 24, 0.2);
+}
+
+.navbar-custom .nav-link {
+  color: var(--text-muted);
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.navbar-custom .nav-link:hover, 
+.navbar-custom .nav-link.active {
+  color: var(--gold-primary);
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 80vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: -80px; /* Pull up under transparent navbar */
+}
+
+/* Using film.jpg or similar as background via inline or class */
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(0deg, var(--bg-dark) 0%, rgba(15,16,20,0.4) 50%, rgba(9,10,12,0.8) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+/* Day Tabs */
+.day-selector {
+  background-color: var(--bg-card);
+  padding: 15px;
+  border-radius: 50px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  margin-top: -30px;
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.day-tab {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 8px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.day-tab:hover, .day-tab.active {
+  background-color: var(--gold-primary);
+  color: #000;
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px var(--card-glow);
+}
+
+/* Movie Cards */
+.movie-card {
+  background-color: var(--bg-card);
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  height: 100%;
+}
+
+.movie-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6), 0 0 20px var(--card-glow);
+}
+
+.movie-img-container {
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 2/3; /* Standard movie poster ratio */
+}
+
+.movie-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.movie-card:hover .movie-img-container img {
+  transform: scale(1.1);
+}
+
+.movie-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.movie-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.movie-meta {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.footer-custom {
+  background-color: var(--bg-darker);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 30px 0;
+  margin-top: 50px;
+}
